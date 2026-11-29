@@ -5,6 +5,7 @@
   "contact": {
     "website": "https://github.com/BilaC0de/extensions-manga"
   },
+  "iconUrl": "https://keiyoushi.github.io/android-chrome-192x192.png",
   "extensionList": {
     "extensions": [
       {
@@ -957,9 +958,9 @@
         "name": "Comikey",
         "packageName": "eu.kanade.tachiyomi.extension.all.comikey",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.comikey-v1.6.15.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.comikey-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/comikey/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.comikey-v1.6.15.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.comikey-v1.6.15.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106015",
@@ -1092,9 +1093,9 @@
         "name": "Cubari",
         "packageName": "eu.kanade.tachiyomi.extension.all.cubari",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.cubari-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.cubari-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/cubari/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.cubari-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.cubari-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2241,9 +2242,9 @@
         "name": "HDoujin",
         "packageName": "eu.kanade.tachiyomi.extension.all.hdoujin",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.hdoujin-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.hdoujin-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/hdoujin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.hdoujin-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.hdoujin-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -3504,9 +3505,9 @@
         "name": "Jago Dibuja",
         "packageName": "eu.kanade.tachiyomi.extension.all.jagodibuja",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.jagodibuja-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.jagodibuja-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/jagodibuja/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.jagodibuja-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.jagodibuja-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3855,9 +3856,9 @@
         "name": "SchaleNetwork",
         "packageName": "eu.kanade.tachiyomi.extension.all.koharu",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.koharu-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.koharu-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/schalenetwork/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.koharu-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.koharu-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -4206,9 +4207,9 @@
         "name": "Lunar Manga",
         "packageName": "eu.kanade.tachiyomi.extension.all.lunaranime",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.lunaranime-v1.6.14.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.lunaranime-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/lunaranime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.lunaranime-v1.6.14.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.lunaranime-v1.6.14.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106014",
@@ -5253,9 +5254,9 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.mangafire-v1.6.41.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.mangafire-v1.6.41.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-all.mangafire-v1.6.41.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.mangafire-v1.6.41.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106041",
@@ -6342,9 +6343,9 @@
         "name": "Manga UP!",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaup",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.mangaup-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.mangaup-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/mangaup/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.mangaup-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.mangaup-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -6822,9 +6823,9 @@
         "name": "NamiComi",
         "packageName": "eu.kanade.tachiyomi.extension.all.namicomi",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.namicomi-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.namicomi-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/namicomi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.namicomi-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.namicomi-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -8877,6 +8878,93 @@
         ]
       },
       {
+        "name": "Toonsutra",
+        "packageName": "eu.kanade.tachiyomi.extension.all.toonsutra",
+        "resources": {
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.toonsutra-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/toonsutra/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.toonsutra-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8744370575262715547",
+            "name": "Toonsutra",
+            "language": "en",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "8816744463756298750",
+            "name": "Toonsutra",
+            "language": "hi",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "7517155222716094461",
+            "name": "Toonsutra",
+            "language": "ta",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "144029926526451672",
+            "name": "Toonsutra",
+            "language": "te",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "6572594807693685551",
+            "name": "Toonsutra",
+            "language": "kn",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "581616612619236990",
+            "name": "Toonsutra",
+            "language": "ml",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "8361191131163912507",
+            "name": "Toonsutra",
+            "language": "mr",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "4161768495874660292",
+            "name": "Toonsutra",
+            "language": "gu",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "4123051650560352884",
+            "name": "Toonsutra",
+            "language": "bn",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "3870353767862949183",
+            "name": "Toonsutra",
+            "language": "id",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "4874013473487383838",
+            "name": "Toonsutra",
+            "language": "es",
+            "homeUrl": "https://www.toonsutra.com"
+          },
+          {
+            "id": "5031886295571815977",
+            "name": "Toonsutra",
+            "language": "pt",
+            "homeUrl": "https://www.toonsutra.com"
+          }
+        ]
+      },
+      {
         "name": "Twicomi",
         "packageName": "eu.kanade.tachiyomi.extension.all.twicomi",
         "resources": {
@@ -8949,9 +9037,9 @@
         "name": "Webcomics",
         "packageName": "eu.kanade.tachiyomi.extension.all.webcomics",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.webcomics-v1.6.14.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.webcomics-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/webcomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-all.webcomics-v1.6.14.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-all.webcomics-v1.6.14.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106014",
@@ -10812,9 +10900,9 @@
         "name": "Dilar",
         "packageName": "eu.kanade.tachiyomi.extension.ar.dilar",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ar.dilar-v1.6.22.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.dilar-v1.6.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ar/dilar/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ar.dilar-v1.6.22.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.dilar-v1.6.22.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106022",
@@ -11001,9 +11089,9 @@
         "name": "Kawii Manga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.kawiimanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.kawiimanga-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.kawiimanga-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ar/kawiimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.kawiimanga-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.kawiimanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -11365,9 +11453,9 @@
         "name": "MangaTek",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangatek",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.mangatek-v1.6.14.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.mangatek-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ar/mangatek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.mangatek-v1.6.14.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.mangatek-v1.6.14.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106014",
@@ -11596,9 +11684,9 @@
         "name": "ProComic",
         "packageName": "eu.kanade.tachiyomi.extension.ar.procomic",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.procomic-v1.6.11.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.procomic-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ar/procomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ar.procomic-v1.6.11.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ar.procomic-v1.6.11.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106011",
@@ -11995,9 +12083,9 @@
         "name": "AllManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.allanime",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.allanime-v1.6.32.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.allanime-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/allanime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.allanime-v1.6.32.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.allanime-v1.6.32.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106032",
@@ -12604,9 +12692,9 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.batcave-v1.6.14.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.batcave-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/batcave/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.batcave-v1.6.14.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.batcave-v1.6.14.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106014",
@@ -12961,9 +13049,9 @@
         "name": "Coffee Manga (Unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.en.coffeemangaunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.coffeemangaunoriginal-v1.6.61.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.coffeemangaunoriginal-v1.6.61.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/coffeemangaunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.coffeemangaunoriginal-v1.6.61.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.coffeemangaunoriginal-v1.6.61.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106061",
@@ -13087,13 +13175,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.comix-v1.6.66.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.comix-v1.6.67.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.comix-v1.6.66.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.comix-v1.6.67.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -13532,9 +13620,9 @@
         "name": "Dream-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.dreammanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.dreammanga-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.dreammanga-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/dreammanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.dreammanga-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.dreammanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -14918,9 +15006,9 @@
         "name": "Hiperdex",
         "packageName": "eu.kanade.tachiyomi.extension.en.hiperdex",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.hiperdex-v1.6.92.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.hiperdex-v1.6.92.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/hiperdex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.hiperdex-v1.6.92.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.hiperdex-v1.6.92.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106092",
@@ -15176,9 +15264,9 @@
         "name": "InfinityScans",
         "packageName": "eu.kanade.tachiyomi.extension.en.infinityscans",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.infinityscans-v1.6.18.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.infinityscans-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/infinityscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.infinityscans-v1.6.18.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.infinityscans-v1.6.18.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106018",
@@ -15218,9 +15306,9 @@
         "name": "INKR",
         "packageName": "eu.kanade.tachiyomi.extension.en.inkr",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.inkr-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.inkr-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/inkr/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.inkr-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.inkr-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -15659,9 +15747,9 @@
         "name": "K Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.kmanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.kmanga-v1.6.8.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.kmanga-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/kmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.kmanga-v1.6.8.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.kmanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -16163,13 +16251,13 @@
         "name": "MadaraDex",
         "packageName": "eu.kanade.tachiyomi.extension.en.madaradex",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.madaradex-v1.6.67.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.madaradex-v1.6.68.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/madaradex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.madaradex-v1.6.67.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.madaradex-v1.6.68.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -16373,9 +16461,9 @@
         "name": "Manga-Bay",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangabay",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.mangabay-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangabay-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/mangabay/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.mangabay-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangabay-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -16478,9 +16566,9 @@
         "name": "MangaCloud",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangacloud",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.mangacloud-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangacloud-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/mangacloud/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.mangacloud-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangacloud-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -16583,9 +16671,9 @@
         "name": "MangaDot",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangadotnet",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-en.mangadotnet-v1.6.31.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangadotnet-v1.6.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/all/mangadotnet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-en.mangadotnet-v1.6.31.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.mangadotnet-v1.6.31.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106031",
@@ -19423,9 +19511,9 @@
         "name": "OceComic",
         "packageName": "eu.kanade.tachiyomi.extension.en.ocecomic",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.ocecomic-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.ocecomic-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/ocecomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.ocecomic-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.ocecomic-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -20536,9 +20624,9 @@
         "name": "ReiManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.reimanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.reimanga-v1.6.10.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.reimanga-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/reimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.reimanga-v1.6.10.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.reimanga-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -21082,9 +21170,9 @@
         "name": "SpyFakku",
         "packageName": "eu.kanade.tachiyomi.extension.en.spyfakku",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.spyfakku-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.spyfakku-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/spyfakku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.spyfakku-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.spyfakku-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -21318,9 +21406,9 @@
         "name": "Temple Scan",
         "packageName": "eu.kanade.tachiyomi.extension.en.templescan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.templescan-v1.6.70.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.templescan-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/templescan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.templescan-v1.6.70.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.templescan-v1.6.70.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106070",
@@ -21360,9 +21448,9 @@
         "name": "The Blank",
         "packageName": "eu.kanade.tachiyomi.extension.en.theblank",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.theblank-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.theblank-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/theblank/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.theblank-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.theblank-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -21486,9 +21574,9 @@
         "name": "The Interpretation of Shadows",
         "packageName": "eu.kanade.tachiyomi.extension.en.theinterpretationofshadows",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.theinterpretationofshadows-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.theinterpretationofshadows-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/theinterpretationofshadows/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-en.theinterpretationofshadows-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.theinterpretationofshadows-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -21759,9 +21847,9 @@
         "name": "Toonkotsu",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonkotsu",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.toonkotsu-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.toonkotsu-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/toonkotsu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.toonkotsu-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.toonkotsu-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -21855,9 +21943,9 @@
         "name": "Toptoon",
         "packageName": "eu.kanade.tachiyomi.extension.en.toptoon",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.toptoon-v1.6.0.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.toptoon-v1.6.0.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/toptoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-en.toptoon-v1.6.0.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.toptoon-v1.6.0.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106000",
@@ -22243,9 +22331,9 @@
         "name": "WebtoonLib",
         "packageName": "eu.kanade.tachiyomi.extension.en.webtoonlib",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.webtoonlib-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.webtoonlib-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/en/webtoonlib/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-en.webtoonlib-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-en.webtoonlib-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -22936,9 +23024,9 @@
         "name": "CapibaraTraductor",
         "packageName": "eu.kanade.tachiyomi.extension.es.capibaratraductor",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.capibaratraductor-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.capibaratraductor-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/capibaratraductor/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.capibaratraductor-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.capibaratraductor-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -22957,9 +23045,9 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.catharsisworld-v1.6.11.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.catharsisworld-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.catharsisworld-v1.6.11.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.catharsisworld-v1.6.11.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106011",
@@ -22978,9 +23066,9 @@
         "name": "Catoons",
         "packageName": "eu.kanade.tachiyomi.extension.es.catmanhwas",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.catmanhwas-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.catmanhwas-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/catmanhwas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.catmanhwas-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.catmanhwas-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -23062,9 +23150,9 @@
         "name": "Code Arc Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.codearc",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.codearc-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.codearc-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/codearc/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.codearc-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.codearc-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -23278,9 +23366,9 @@
         "name": "Emperor Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.emperorscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.emperorscan-v1.6.75.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.emperorscan-v1.6.75.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/emperorscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-es.emperorscan-v1.6.75.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.emperorscan-v1.6.75.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106075",
@@ -23551,9 +23639,9 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.ikigaimangas-v1.6.44.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.ikigaimangas-v1.6.44.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/ikigaimangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.ikigaimangas-v1.6.44.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.ikigaimangas-v1.6.44.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106044",
@@ -23803,9 +23891,9 @@
         "name": "Komiwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.komiwa",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/531f711/tachiyomi-es.komiwa-v1.6.7.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.komiwa-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/komiwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/531f711/tachiyomi-es.komiwa-v1.6.7.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.komiwa-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -23824,9 +23912,9 @@
         "name": "Kumanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.kumanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.kumanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.kumanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/kumanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.kumanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.kumanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -24332,13 +24420,13 @@
         "name": "ManhwaOnline",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwaonline",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-es.manhwaonline-v1.6.61.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.manhwaonline-v1.6.62.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/manhwaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-es.manhwaonline-v1.6.61.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.manhwaonline-v1.6.62.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106061",
-        "versionName": "1.6.61",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -24731,13 +24819,13 @@
         "name": "ONF MANGAS",
         "packageName": "eu.kanade.tachiyomi.extension.es.onfmangas",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-es.onfmangas-v1.6.11.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.onfmangas-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/onfmangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-1/tachiyomi-es.onfmangas-v1.6.11.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.onfmangas-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -25157,9 +25245,9 @@
         "name": "Aedex",
         "packageName": "eu.kanade.tachiyomi.extension.es.templescanesp",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-es.templescanesp-v1.6.80.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.templescanesp-v1.6.80.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/aedex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-es.templescanesp-v1.6.80.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.templescanesp-v1.6.80.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106080",
@@ -25436,9 +25524,9 @@
         "name": "Yupmanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.yupmanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.yupmanga-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.yupmanga-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/es/yupmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-es.yupmanga-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-es.yupmanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -25755,9 +25843,9 @@
         "name": "CrunchyScan (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.crunchyscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.crunchyscan-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.crunchyscan-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/crunchyscanunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.crunchyscan-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.crunchyscan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -25797,9 +25885,9 @@
         "name": "Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.epsilonscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.epsilonscan-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.epsilonscan-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/epsilonscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.epsilonscan-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.epsilonscan-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -26007,9 +26095,9 @@
         "name": "Japscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.japscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.japscan-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.japscan-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/japscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.japscan-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.japscan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -26028,9 +26116,9 @@
         "name": "Japscan (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.japscanst",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.japscanst-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.japscanst-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/japscanst/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.japscanst-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.japscanst-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -26049,9 +26137,9 @@
         "name": "Kana Konoha (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.kanakonohast",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.kanakonohast-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.kanakonohast-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/kanakonohast/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.kanakonohast-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.kanakonohast-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -26217,9 +26305,9 @@
         "name": "Mangadraft (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangadraftst",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.mangadraftst-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.mangadraftst-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/mangadraftst/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.mangadraftst-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.mangadraftst-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -26385,9 +26473,9 @@
         "name": "Mangas Origines (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesst",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.mangasoriginesst-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.mangasoriginesst-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/mangasoriginesst/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.mangasoriginesst-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.mangasoriginesst-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -26406,9 +26494,9 @@
         "name": "Only Yaoi Scan Trad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.onlyyaoiscantrad",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.onlyyaoiscantrad-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.onlyyaoiscantrad-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/onlyyaoiscantrad/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.onlyyaoiscantrad-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.onlyyaoiscantrad-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -26427,9 +26515,9 @@
         "name": "Only Yuri Scan Trad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.onlyyuriscantrad",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.onlyyuriscantrad-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.onlyyuriscantrad-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/onlyyuriscantrad/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.onlyyuriscantrad-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.onlyyuriscantrad-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -26448,9 +26536,9 @@
         "name": "Ono",
         "packageName": "eu.kanade.tachiyomi.extension.fr.ono",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.ono-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.ono-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/ono/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.ono-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.ono-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -26574,9 +26662,9 @@
         "name": "Scan-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanmanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.scanmanga-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.scanmanga-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/scanmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.scanmanga-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.scanmanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -26679,9 +26767,9 @@
         "name": "Soft Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.softepsilonscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.softepsilonscan-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.softepsilonscan-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/softepsilonscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-fr.softepsilonscan-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.softepsilonscan-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -26742,9 +26830,9 @@
         "name": "Sushiscan (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscanst",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.sushiscanst-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.sushiscanst-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/sushiscanst/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.sushiscanst-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.sushiscanst-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -26805,9 +26893,9 @@
         "name": "Univers Otaku (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.universotakust",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.universotakust-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.universotakust-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/universotakust/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-fr.universotakust-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-fr.universotakust-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -27125,9 +27213,9 @@
         "name": "CosmicScans",
         "packageName": "eu.kanade.tachiyomi.extension.id.cosmicscansid",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-id.cosmicscansid-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.cosmicscansid-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/id/cosmicscansid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-id.cosmicscansid-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.cosmicscansid-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -27524,9 +27612,9 @@
         "name": "VoraToon",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikcast",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.komikcast-v1.6.92.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.komikcast-v1.6.92.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/id/voratoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.komikcast-v1.6.92.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.komikcast-v1.6.92.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106092",
@@ -28742,9 +28830,9 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.softkomik-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.softkomik-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/id/softkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.softkomik-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.softkomik-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -28830,9 +28918,9 @@
         "name": "West Manga",
         "packageName": "eu.kanade.tachiyomi.extension.id.westmanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.westmanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.westmanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/id/westmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-id.westmanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-id.westmanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -29464,9 +29552,9 @@
         "name": "BookWalker Japan",
         "packageName": "eu.kanade.tachiyomi.extension.ja.bookwalkerjp",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.bookwalkerjp-v1.6.6.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.bookwalkerjp-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ja/bookwalkerjp/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.bookwalkerjp-v1.6.6.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.bookwalkerjp-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -30373,9 +30461,9 @@
         "name": "Hakusensha e-net",
         "packageName": "eu.kanade.tachiyomi.extension.ja.hakusensha",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.hakusensha-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.hakusensha-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ja/hakusensha/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.hakusensha-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.hakusensha-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -31297,9 +31385,9 @@
         "name": "Mangaraw.best",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawbest",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.mangarawbest-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.mangarawbest-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ja/mangarawbest/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.mangarawbest-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.mangarawbest-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -32588,9 +32676,9 @@
         "name": "Zebrack",
         "packageName": "eu.kanade.tachiyomi.extension.ja.zebrack",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.zebrack-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.zebrack-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ja/zebrack/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ja.zebrack-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ja.zebrack-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -32983,9 +33071,9 @@
         "name": "Newtoki (SBXH)",
         "packageName": "eu.kanade.tachiyomi.extension.ko.sbxh",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ko.sbxh-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ko.sbxh-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ko/sbxh/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ko.sbxh-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ko.sbxh-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -33335,9 +33423,9 @@
         "name": "Baozinho",
         "packageName": "eu.kanade.tachiyomi.extension.pt.baozinho",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-pt.baozinho-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.baozinho-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-pt.baozinho-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.baozinho-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -33797,9 +33885,9 @@
         "name": "Funktoon",
         "packageName": "eu.kanade.tachiyomi.extension.pt.funktoon",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-pt.funktoon-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.funktoon-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/pt/funktoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-pt.funktoon-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.funktoon-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -34070,9 +34158,9 @@
         "name": "HipercooL",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hipercool",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.hipercool-v1.6.66.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.hipercool-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/pt/hipercool/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.hipercool-v1.6.66.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.hipercool-v1.6.66.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106066",
@@ -34091,9 +34179,9 @@
         "name": "Hipertoon",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hipertoon",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.hipertoon-v1.6.12.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.hipertoon-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/pt/hipertoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.hipertoon-v1.6.12.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.hipertoon-v1.6.12.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106012",
@@ -34553,9 +34641,9 @@
         "name": "ToonLivre",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangalivre",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-pt.mangalivre-v1.6.91.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.mangalivre-v1.6.91.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/pt/mangalivre/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-pt.mangalivre-v1.6.91.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.mangalivre-v1.6.91.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106091",
@@ -35771,13 +35859,13 @@
         "name": "XXX Yaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.xxxyaoi",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.xxxyaoi-v1.6.78.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.xxxyaoi-v1.6.79.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/pt/xxxyaoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-pt.xxxyaoi-v1.6.78.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-pt.xxxyaoi-v1.6.79.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106078",
-        "versionName": "1.6.78",
+        "versionCode": "106079",
+        "versionName": "1.6.79",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -35939,9 +36027,9 @@
         "name": "Com-X",
         "packageName": "eu.kanade.tachiyomi.extension.ru.comx",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ru.comx-v1.6.45.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.comx-v1.6.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ru/comx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-ru.comx-v1.6.45.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.comx-v1.6.45.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106045",
@@ -36006,9 +36094,9 @@
         "name": "HentaiLib",
         "packageName": "eu.kanade.tachiyomi.extension.ru.hentailib",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.hentailib-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.hentailib-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ru/hentailib/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.hentailib-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.hentailib-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -36111,9 +36199,9 @@
         "name": "MangaLib",
         "packageName": "eu.kanade.tachiyomi.extension.ru.mangalib",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.mangalib-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.mangalib-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ru/mangalib/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.mangalib-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.mangalib-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -36518,9 +36606,9 @@
         "name": "SlashLib",
         "packageName": "eu.kanade.tachiyomi.extension.ru.yaoilib",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.yaoilib-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.yaoilib-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/ru/slashlib/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-ru.yaoilib-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-ru.yaoilib-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -37820,9 +37908,9 @@
         "name": "ArazNovel",
         "packageName": "eu.kanade.tachiyomi.extension.tr.araznovel",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-tr.araznovel-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-tr.araznovel-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/tr/araznovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-tr.araznovel-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-tr.araznovel-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -38051,9 +38139,9 @@
         "name": "G\u00f6lge Bah\u00e7esi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.golgebahcesi",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-tr.golgebahcesi-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-tr.golgebahcesi-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/tr/golgebahcesi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-tr.golgebahcesi-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-tr.golgebahcesi-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -40050,20 +40138,20 @@
         "name": "Dua Leo Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-vi.dualeotruyen-v1.6.40.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.dualeotruyen-v1.6.41.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/dualeotruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-vi.dualeotruyen-v1.6.40.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.dualeotruyen-v1.6.41.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106040",
-        "versionName": "1.6.40",
+        "versionCode": "106041",
+        "versionName": "1.6.41",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1039830224122325226",
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
-            "homeUrl": "https://dualeotruyengf.com"
+            "homeUrl": "https://dualeotruyentj.com"
           }
         ]
       },
@@ -40092,9 +40180,9 @@
         "name": "Goc Truyen Tranh Vui",
         "packageName": "eu.kanade.tachiyomi.extension.vi.goctruyentranhvui",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.goctruyentranhvui-v1.6.20.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.goctruyentranhvui-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/goctruyentranhvui/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.goctruyentranhvui-v1.6.20.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.goctruyentranhvui-v1.6.20.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106020",
@@ -40155,9 +40243,9 @@
         "name": "CBHentai",
         "packageName": "eu.kanade.tachiyomi.extension.vi.hentaicube",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-vi.hentaicube-v1.6.103.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hentaicube-v1.6.103.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/hentaicube/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-vi.hentaicube-v1.6.103.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hentaicube-v1.6.103.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106103",
@@ -40169,6 +40257,27 @@
             "name": "CBHentai",
             "language": "vi",
             "homeUrl": "https://2tencb.pro"
+          }
+        ]
+      },
+      {
+        "name": "HentaiVNReal",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.hentaivnreal",
+        "resources": {
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hentaivnreal-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/hentaivnreal/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hentaivnreal-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5224418916443206491",
+            "name": "HentaiVNReal",
+            "language": "vi",
+            "homeUrl": "https://hentaivnreal.com"
           }
         ]
       },
@@ -40218,9 +40327,9 @@
         "name": "H\u1ecdc Vi\u1ec7n 2Ten",
         "packageName": "eu.kanade.tachiyomi.extension.vi.hv2tcomics",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.hv2tcomics-v1.6.5.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hv2tcomics-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/hv2tcomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.hv2tcomics-v1.6.5.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.hv2tcomics-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -40386,9 +40495,9 @@
         "name": "Luvaholic",
         "packageName": "eu.kanade.tachiyomi.extension.vi.luvaholic",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.luvaholic-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.luvaholic-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/luvaholic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.luvaholic-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.luvaholic-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -40428,9 +40537,9 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-vi.lxhentai-v1.6.45.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.lxhentai-v1.6.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/lxhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/c6197ad/tachiyomi-vi.lxhentai-v1.6.45.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.lxhentai-v1.6.45.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106045",
@@ -41582,9 +41691,9 @@
         "name": "ViTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.vitruyen",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.vitruyen-v1.6.2.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.vitruyen-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/vitruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.vitruyen-v1.6.2.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.vitruyen-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -41603,9 +41712,9 @@
         "name": "YuriGarden",
         "packageName": "eu.kanade.tachiyomi.extension.vi.yurigarden",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.yurigarden-v1.6.15.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.yurigarden-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/yurigarden/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-vi.yurigarden-v1.6.15.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.yurigarden-v1.6.15.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106015",
@@ -41624,9 +41733,9 @@
         "name": "YuriNeko",
         "packageName": "eu.kanade.tachiyomi.extension.vi.yurineko",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-vi.yurineko-v1.6.11.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.yurineko-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/vi/yurineko/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d1ad140/tachiyomi-vi.yurineko-v1.6.11.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-vi.yurineko-v1.6.11.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106011",
@@ -41708,13 +41817,13 @@
         "name": "Baozi Manhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.baozimanhua",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.baozimanhua-v1.6.33.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.baozimanhua-v1.6.34.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/baozimanhua/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.baozimanhua-v1.6.33.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.baozimanhua-v1.6.34.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106033",
-        "versionName": "1.6.33",
+        "versionCode": "106034",
+        "versionName": "1.6.34",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -41861,9 +41970,9 @@
         "name": "BookWalker Taiwan",
         "packageName": "eu.kanade.tachiyomi.extension.zh.bookwalkertw",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-zh.bookwalkertw-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.bookwalkertw-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/bookwalkertw/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-zh.bookwalkertw-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.bookwalkertw-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -41975,9 +42084,9 @@
         "name": "Creative Comic Collection",
         "packageName": "eu.kanade.tachiyomi.extension.zh.creativecomic",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-zh.creativecomic-v1.6.4.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.creativecomic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/creativecomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/59d67e3/tachiyomi-zh.creativecomic-v1.6.4.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.creativecomic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -42153,13 +42262,13 @@
         "name": "HanabiManga",
         "packageName": "eu.kanade.tachiyomi.extension.zh.hanabimanga",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.hanabimanga-v1.6.7.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.hanabimanga-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/hanabimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.hanabimanga-v1.6.7.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.hanabimanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42237,13 +42346,13 @@
         "name": "Shenshi Huisuo",
         "packageName": "eu.kanade.tachiyomi.extension.zh.hentaiclub",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.hentaiclub-v1.6.1.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.hentaiclub-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/hentaiclub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.hentaiclub-v1.6.1.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.hentaiclub-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42368,13 +42477,13 @@
         "name": "Jinman Tiantang",
         "packageName": "eu.kanade.tachiyomi.extension.zh.jinmantiantang",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.jinmantiantang-v1.6.64.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.jinmantiantang-v1.6.65.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/zh/jinmantiantang/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/d3405d3-3/tachiyomi-zh.jinmantiantang-v1.6.64.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/e2a9897/tachiyomi-zh.jinmantiantang-v1.6.65.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106064",
-        "versionName": "1.6.64",
+        "versionCode": "106065",
+        "versionName": "1.6.65",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
