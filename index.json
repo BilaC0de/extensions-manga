@@ -26488,13 +26488,13 @@
         "name": "Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.epsilonscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.epsilonscan-v1.6.10.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/47b6c18/tachiyomi-fr.epsilonscan-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/epsilonscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.epsilonscan-v1.6.10.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/47b6c18/tachiyomi-fr.epsilonscan-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -27370,13 +27370,13 @@
         "name": "Soft Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.softepsilonscan",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.softepsilonscan-v1.6.10.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/47b6c18/tachiyomi-fr.softepsilonscan-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/softepsilonscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.softepsilonscan-v1.6.10.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/47b6c18/tachiyomi-fr.softepsilonscan-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
