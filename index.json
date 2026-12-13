@@ -27223,20 +27223,20 @@
         "name": "Rimu Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.rimuscans",
         "resources": {
-          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.rimuscans-v1.6.3.apk",
+          "apkUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/de5d41e/tachiyomi-fr.rimuscans-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/BilaC0de/mangas-extensions-source@dev/src/fr/rimuscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/929ae15-2/tachiyomi-fr.rimuscans-v1.6.3.jar"
+          "jarUrl": "https://github.com/BilaC0de/extensions-manga/releases/download/de5d41e/tachiyomi-fr.rimuscans-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "203984087587807085",
             "name": "Rimu Scans",
             "language": "fr",
-            "homeUrl": "https://rimu-scans.com"
+            "homeUrl": "https://rimucomics.com"
           }
         ]
       },
